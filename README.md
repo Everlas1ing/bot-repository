@@ -29,13 +29,13 @@
 *Приклад `finance_data.json`:*
 ```json
 {
-    "budget": 5000.0,
+    "budget": 15000.0,
     "expenses": [
         {
-            "amount": 150.0,
+            "amount": 3000.0,
             "category": "Їжа",
-            "date": "2023-11-01",
-            "comment": "Обід в їдальні"
+            "date": "2025-12-12",
+            "comment": "Добре поїв в макдональдсі"
         }
     ]
 }
